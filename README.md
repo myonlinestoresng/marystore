@@ -1,0 +1,2 @@
+# marystore
+myonlinestore - online shop
